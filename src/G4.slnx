@@ -11,7 +11,7 @@
     <File Path="../README.md" />
   </Folder>
   <Folder Name="/.github/">
-    <File Path="../.github/workflows/release-pipline.yml" />
+    <File Path="../.github/workflows/release-pipeline.yml" />
     <File Path=".github.env" />
     <File Path=".mcp.json" />
   </Folder>
